@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head><title>Lista de Alunos</title></head>
+  <body>
+    <h1>Alunos</h1>
+
+    <table border="1" cellpadding="5">
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Nota</th>
+        <th>Status</th>
+        <th>Ações</th>
+      </tr>
+     {% for item in aluno%}
+      <tr>
+        <td>{{item.nome}}</td>
+        <td>{{item.idade}}</td>
+        <td>{{item.Status}}</td>
+        <td>{{item.Nota}}</td>
+       
+        <td>
+         
+            resultado
+       
+        </td>
+        <td>
+          <a href=>✏️ Editar</a>
+          <form action="" method="post" style="display:inline;">
+            <button type="submit">🗑️ Excluir</button>
+          </form>
+        </td>
+        {% endfor %}
+      </tr>
+     
+    </table>
+  </body>
+</html>
